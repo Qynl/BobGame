@@ -2,9 +2,9 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.3 |
+| Version | 1.4 |
 | Date | 12 December 2026 |
-| Total concept images | 34, plus 3 branding files |
+| Total concept images | 39, plus 3 branding files |
 | Style | Stylised 3D game look in the spirit of Pressure; Lank studies from the owner's sketch |
 | Location | `assets/` |
 | Status | Concept and look-target art. Not final in-game textures. |
@@ -73,17 +73,24 @@ The hub is a 1943 concrete bunker and pump station. Marn's shop is a steel decom
 | File | Size | Use | Status |
 |---|---|---|---|
 | `assets/rooms/entry-lock.jpg` | 1392×752 | Entry room look target | Look target |
-| `assets/rooms/pump-hall.jpg` | 1392×752 | Floodworks hero room | Look target |
-| `assets/rooms/breaker-room.jpg` | 1392×752 | Power objective room | Look target |
+| `assets/rooms/pump-hall.jpg` | 1392×752 | Floodworks hero room, the Drum on its hook | Look target |
+| `assets/rooms/pump-room.jpg` | 1392×752 | Pump objective room, hands in the inspection glass | Look target |
+| `assets/rooms/breaker-room.jpg` | 1392×752 | Power objective room, hand over the cabinets | Look target |
 | `assets/rooms/drowned-bunks.jpg` | 1392×752 | Bunkline / lore room | Look target |
 | `assets/rooms/resin-gallery.jpg` | 1392×752 | Resin Gallery | Look target |
 | `assets/rooms/choir-shaft.jpg` | 1392×752 | Choirworks vertical room | Look target |
 | `assets/rooms/underlake.jpg` | 1392×752 | Underlake crossing | Look target |
 | `assets/rooms/lift-exit.jpg` | 1392×752 | Extraction room | Look target |
-| `assets/rooms/vent-crawl.jpg` | 1392×752 | Crawlspace connector | Look target |
-| `assets/rooms/corridor-scare.jpg` | 1392×752 | Long corridor reveal | Look target |
+| `assets/rooms/vent-crawl.jpg` | 1392×752 | Crawlspace connector, Lank folded in the tunnel | Look target |
+| `assets/rooms/corridor-scare.jpg` | 1392×752 | Long corridor reveal, Lank in the far doorway | Look target |
+| `assets/rooms/junction-safe.jpg` | 1392×752 | Safe room, lamp recharge coil, chalk map | Look target |
+| `assets/rooms/sump-crossing.jpg` | 1392×752 | Bridge set piece, red lamp, body in the water | Look target |
+| `assets/rooms/bell-alcove.jpg` | 1392×752 | Bellkeeper alcove and bell shrine | Look target |
+| `assets/rooms/wick-shaft.jpg` | 1392×752 | Finale shaft, coiled filament, hand to the lamp | Look target |
 
-**Missing:** junction safe room, secret nook, pump room upper catwalk, Bunkline corridor, Wick finale. Add during M2.
+**Presence rule:** every room plate stages one thing that should not be there. See `18_ROOM_BIBLE.md` §4 and `20_SCARE_LEDGER.md`.
+
+**Missing:** secret resin nook, pump room upper catwalk, Bunkline corridor, branch cache art, and a second angle for each card. Add during M2.
 
 ---
 

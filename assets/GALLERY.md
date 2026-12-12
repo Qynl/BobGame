@@ -1,6 +1,8 @@
 # HOLLOWDEEP — Visual Gallery
 
-**34 concept images, plus 3 branding files.** These are the game's look targets: stylised 3D horror in the spirit of Pressure. Chunky readable shapes, painted textures, thick fog, near-black frames, and one saturated light per shot. They are AI-assisted concept art, not screenshots from a finished build. The Lank panels are stylised studies of the project owner's sketch.
+**39 concept images, plus 3 branding files.** These are the game's look targets: stylised 3D horror in the spirit of Pressure. Chunky readable shapes, painted textures, thick fog, near-black frames, and one saturated light per shot. They are AI-assisted concept art, not screenshots from a finished build. The Lank panels are stylised studies of the project owner's sketch.
+
+**Presence rule.** Every room frame stages one thing that should not be there: a pale hand, a turned back, a black arm over a cabinet, a shape in the doorway, or the Lank itself. An empty room is a corridor with better walls.
 
 > **Look rules.** Not photoreal. Build the frame from a cold blue-black base, one hard practical light, and one saturated accent: amber for work lamps, red for danger, green for power, amber-gold for resin. Keep 80 percent of the frame dark. Let fog eat the far wall. Faces and monsters read as silhouettes first. No glowing eyes on the Lank, ever.
 >
@@ -62,11 +64,11 @@
 
 ![HOLLOWDEEP cover](keyart/cover.jpg)
 
-**Cover.** The Lank stands in the tunnel and the title sits in the dark below it. 832×1248.
+**Cover.** The Lank stands in the far doorway of a flooded corridor, funnel head and needle mouth lit by one lamp, and the title sits in the dark below. 832×1248.
 
 ![HOLLOWDEEP hero](keyart/hero-wide.jpg)
 
-**Hero wide.** The flooded pump hall under one sodium lamp. 1600×900. README and press.
+**Hero wide.** The Drum hangs from the crane hook in the flooded pump hall, under one sodium lamp. 1600×900. README and press.
 
 ![Roblox thumbnail](keyart/roblox-thumbnail.jpg)
 
@@ -102,31 +104,35 @@
 
 ![Entry lock](rooms/entry-lock.jpg)
 
-**Entry Lock.** A round steel blast door with a spoked wheel, a red caged lamp, a tether anchor and ankle-deep water.
+**Entry Lock.** A round steel blast door with a spoked wheel, a red caged lamp, a tether anchor and ankle-deep water. The safe start.
 
 ![Pump hall](rooms/pump-hall.jpg)
 
-**Flooded Hall / pump hall.** Two dead pumps over a black sump, fat pipes, a catwalk, one swinging sodium lamp, blue fog at the far door.
+**Flooded Hall / pump hall.** Two dead pumps over a black sump, one swinging sodium lamp, blue fog. The Drum hangs from the crane hook: a person-sized cocoon of wet black cable with a pale hand hanging out of it.
+
+![Pump room](rooms/pump-room.jpg)
+
+**Pump Room.** Three red valve wheels on a platform, one amber work lamp, green water. In the pump housing at chest height, two pale hands are pressed flat against the inside of the inspection glass.
 
 ![Breaker room](rooms/breaker-room.jpg)
 
-**Breaker Room.** A wall of old breaker cabinets, a red lever, a green emergency lamp turning the water green.
+**Breaker Room.** A wall of breaker cabinets and a green emergency lamp. A long black arm hangs from the ceiling and its hand curls over the cabinet, fingers reaching for the levers.
 
 ![Drowned bunks](rooms/drowned-bunks.jpg)
 
-**Drowned Bunks.** Steel bunks, thin mattresses, a child's drawing on the wall, boots standing in the water, one bare amber bulb.
+**Drowned Bunks.** Steel bunks, a child's drawing, one bare amber bulb. A thin figure stands at the far bunk with its back turned, and a pale hand rests under the water by the boots.
 
 ![Resin gallery](rooms/resin-gallery.jpg)
 
-**Resin Gallery.** Amber resin running down a pipe and pooling around a boot and a coil of rope. The resin glows from inside.
+**Resin Gallery.** Amber resin runs down a pipe and pools around a boot. At the end of the gallery, a Bloom: a human-shaped amber growth half inside the wall, one arm free, no face.
 
 ![Choir shaft](rooms/choir-shaft.jpg)
 
-**Choir Shaft.** A rusted ladder climbing a concrete shaft into fog, with old speaking tubes bolted to the wall and amber veins in the seams.
+**Choir Shaft.** A rusted ladder in a concrete shaft, and a wall of brass speaking tubes with resin in the seams. One pale arm hangs out of a tube at 6 m, too long for the pipe.
 
 ![Underlake](rooms/underlake.jpg)
 
-**Underlake.** Almost the whole frame is black water and black air. A work boat at the ledge, one red lamp far off, one long broken reflection.
+**Underlake.** Almost the whole frame is black water and black air. A work boat at the ledge, one red lamp, and two pale hands breaking the surface by the gunwale.
 
 ![Lift exit](rooms/lift-exit.jpg)
 
@@ -134,11 +140,27 @@
 
 ![Vent crawl](rooms/vent-crawl.jpg)
 
-**Vent crawl.** A low concrete service tunnel: cables, a fat pipe, shallow black water, a floor grate, and a lamp beam that dies in fog.
+**Vent crawl.** A low concrete service tunnel: cables, a pipe, a floor grate. At the far end, the Lank is folded into the tunnel, head forward, sockets black, too big to be there.
 
 ![Corridor scare](rooms/corridor-scare.jpg)
 
-**Long corridor.** A wet concrete corridor under one sodium lamp, with a doorway at the end that is completely black. Empty. The threat is what you cannot see yet.
+**Long corridor.** A wet concrete corridor under one sodium lamp. The Lank stands in the far doorway, mid-listen: funnel head, hollow sockets, needle slit, one arm rim-lit, the rest a black cut-out.
+
+![Junction](rooms/junction-safe.jpg)
+
+**Junction.** The safe room: a dry concrete island, a lamp recharge coil, two oil cans, a chalk map and one warm lamp. No monster. The tally by the door has one more mark than last time.
+
+![Sump Crossing](rooms/sump-crossing.jpg)
+
+**Sump Crossing.** A narrow steel mesh bridge over black water, one red caged lamp at the far end. A pale arm comes up over the mesh edge, water running off it. The water below is empty and black.
+
+![Bell Alcove](rooms/bell-alcove.jpg)
+
+**Bell Alcove.** A three-metre ruined brass dive suit with a bronze ship's bell where the head should be, its back to you. Thirty smaller bells hang on the wall. It is facing the wall. For now.
+
+![The Wick](rooms/wick-shaft.jpg)
+
+**The Wick (finale).** A vertical shaft of black woven filament, one lamp on a wire, warm mist. At the bottom, a nest of coils with two pure black sockets and a long hand reaching up toward the light.
 
 ---
 
@@ -192,4 +214,4 @@
 
 ## Image credits
 
-Environment, entity, prop and key art images were generated for this project on 12 December 2026. They are AI-assisted game concept art, directed to look like frames from a stylised horror game in the spirit of Pressure. The Lank silhouette, socket, mouth, design sheet and scale sheet are studies of the project owner's sketch. Key art and board type is set in Michroma and IBM Plex Mono. None of these are screenshots from a finished build. See `README.md` for provenance and usage rules.
+Environment, entity, prop and key art images were generated for this project on 12 December 2026. The room plates were rebuilt on the same day to stage a presence in every frame. They are AI-assisted game concept art, directed to look like frames from a stylised horror game in the spirit of Pressure. The Lank silhouette, socket, mouth, design sheet and scale sheet are studies of the project owner's sketch. Key art and board type is set in Michroma and IBM Plex Mono. None of these are screenshots from a finished build. See `README.md` for provenance and usage rules.

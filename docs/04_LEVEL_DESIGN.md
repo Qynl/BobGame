@@ -5,7 +5,7 @@
 | Version | 1.0 |
 | Scope | Sump House hub and The Floodworks vertical slice |
 | Engine targets | Unity 6 prototype, Roblox launch |
-| Room count | 10 per run (9–11 by difficulty) |
+| Room count | 10 main-path rooms plus 2 branches (8 + 2 in Short Contract) |
 
 ---
 
@@ -35,7 +35,7 @@
 | Catwalk height | 2.4 m | Safe from water, loud metal |
 | Ladder spacing | 0.3 m | Climbable in both engines |
 | Hiding spot spacing | 8–12 m | At least 2 per combat room |
-| Tether recharge point | 1 per 3 rooms | Visual: amber coil on wall |
+| Lamp recharge coil | 1 per 3 rooms | Amber coil on the wall |
 | Oil can | 1 per 2 rooms | Visible but not glowing |
 | Landmark | 1 per run | A unique silhouette players remember |
 
@@ -68,7 +68,7 @@ flowchart LR
 2. **Branches:** one loot branch, one secret branch. The secret is found by a visual clue (a draft, a chalk mark, a missing wall panel).
 3. **Loop:** the secret branch may reconnect to the main path near the exit. This rewards exploration with time.
 4. **Objectives:** placed in the three objective rooms. Never two objectives in the same room.
-5. **Safe room:** one room has no monster spawn, a tether recharge, and an oil can. It is a breath, not a fortress.
+5. **Safe room:** one room has no monster spawn, a lamp recharge coil, and an oil can. It is a breath, not a fortress.
 6. **Landmark:** one room has a unique feature visible from two rooms away: the two dead pumps over a black well, a resin seep, a wall of speaking tubes.
 7. **Dead ends:** at most one, and it must contain loot or lore.
 8. **No room repeats in a run.** Each room type can appear once, except corridors.
@@ -89,6 +89,8 @@ flowchart LR
 
 **Seeded runs:** the server (Roblox) or game manager (Unity) owns the seed. The same seed produces the same layout. This enables debugging, daily contracts, and replay.
 
+The full generator is `19_GENERATION_SYSTEM.md`: slot grammar, card weights, branch rules, doors, dressing, Director, flood coupling, validation and worked seeds. The room cards it draws from are in `18_ROOM_BIBLE.md`.
+
 ---
 
 ## 4. Room kit
@@ -106,7 +108,12 @@ flowchart LR
 | **Resin Gallery** | 10×14 | Survey, loot | Amber growths, vertical ledges | Spores, light burst | 2 spots |
 | **Choir Shaft** | 8×16 | Story, hazard | Vertical shaft, speaking tubes, rope | Voice mimic, scream | 1 alcove |
 | **Sump Crossing** | 12×8 | Set piece | Narrow bridge over black water | Fall, Drowned | None, keep short |
+| **Junction** | 8×8 | Safe room | Dry island, tether coil, oil, chalk map | None | None |
+| **Bell Alcove** | 6×8 | Optional hazard | Bell shrine, clapper rope, crate | Ring (40 m noise) | 1 crate |
 | **Lift Exit** | 8×8 | Extraction | Cage, console, red lamp | Final hold | 1 locker |
+| **The Wick** | 12×20 | Finale | Filament shaft, lamp below, valve | None (the choice) | 1 ledge |
+
+Each room has a full dossier in `18_ROOM_BIBLE.md`: entry read, layout, timed beats, the presence in frame, the rule, three variants, failure and art.
 
 ### 4.2 Floodworks slice layout (example seed)
 
@@ -126,7 +133,7 @@ flowchart LR
 
 - **Objectives:** Pump Room (valve), Breaker Room (2 breakers), Drowned Bunks (1 diver tag).
 - **Optional:** Resin Nook (survey anomaly) behind a loose panel in the Flooded Hall.
-- **Safe room:** Junction. Tether recharge and oil.
+- **Safe room:** Junction. Lamp recharge coil and oil.
 - **Landmark:** the two dead pumps over a black well in the Hall, visible from the corridor and the pump room.
 - **Tether anchor:** Entry Lock. 55m is enough to reach the Pump Room but not the secret.
 
@@ -139,6 +146,7 @@ Each room needs:
 - [ ] A water level that communicates the flood stage
 - [ ] Two exits or one exit plus a hiding spot
 - [ ] One piece of environmental story (mug, boot, form, chalk)
+- [ ] One presence in frame: a hand, a shape, a mark, or the Lank
 - [ ] One sound source (drip, pump, radio, pipe)
 - [ ] One reason to turn off the lamp (a red-safe clue or a dark route)
 - [ ] One reason to turn on the lamp (a valve, a clue, a loot glint)
@@ -267,7 +275,7 @@ If the answer to all three is "nothing", the Director failed. Log it and fix the
 - **Hiding spots:** lockers, under bunks, in silt, behind pump housings, in wall alcoves.
 - Place hiding spots with sightlines to the room's main threat. The player should see the Lank pass.
 - Do not place a hiding spot within 2m of an objective. The player must choose.
-- Tether recharge points: amber coils on walls, waist height, with a soft pulse. They are safe but make a 6m hum.
+- Lamp recharge coils: amber coils on walls, waist height, with a soft pulse. They refill the lamp, not the cable. They are safe but make a 6m hum.
 - Tether route: the cable should be visible along the floor, in doorframes, and around corners. It is a map and a liability.
 - Cut points: the cable can be cut by the Lank at a grab. A repair kit fixes it in 4 seconds.
 

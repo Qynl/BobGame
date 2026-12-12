@@ -137,7 +137,7 @@ If the player is moving during the listen, they made a mistake. If they freeze a
 5. 6-second struggle. The player can use a flare. A teammate can hit it.
 6. If not freed, it folds into the nearest vent with the player. The screen goes black. Death.
 
-No instant grab from behind without a wind-up. No grab in the lift, the hub, or the first 20 seconds of a run.
+No instant grab from behind without a wind-up. No grab in the lift, the hub, or the first 45 seconds of a run.
 
 ### 3.5 Movement constraints
 
@@ -230,7 +230,7 @@ The Director tracks **intensity** (0–100). Objectives, loot, and time raise it
 
 1. No spawn in the player's view cone.
 2. No grab without a 0.8s wind-up and an audio tell.
-3. No grab in the first 20 seconds of a run.
+3. No grab in the first 45 seconds of a run.
 4. No grab while a player is in the lift or hub.
 5. Every hunt has at least one escape route: a locker, a dark corner, a red lamp, or a vent the player can reach in 3 seconds.
 6. If a player is grabbed twice in 2 minutes, the Director eases off for 90 seconds.

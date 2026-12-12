@@ -283,7 +283,7 @@ Hold interactions use a radial fill in the HUD.
 - Grab: 6s struggle; flare pressed in range frees; else call KillPlayer.
 - Retreat: 8s after flare, move away 5 m/s.
 - Kill: 25s cooldown, respawn far away.
-- Never enters the lift/lobby; never grabs in the first 20s.
+- Never enters the lift/lobby; never grabs in the first 45s.
 - Movement is blocked by walls? The waypoint graph runs through doorways, so path following is safe. Add a spherecast to avoid clipping.
 - The Lank is a hierarchy of primitives: root capsule (invisible collider), body, head, arms, legs. `LankAnimator` sways them. No Rigidbody.
 

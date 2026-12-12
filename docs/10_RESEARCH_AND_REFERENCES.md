@@ -82,7 +82,7 @@
 
 ### 2.4 Pressure visual language (art research, December 2026)
 
-This is the reference behind the v1.3 art pass. It is a reading of the game's look, not a copy of its assets.
+This is the reference behind the current art pass. It is a reading of the game's look, not a copy of its assets.
 
 **Rendering.** Hand-authored mid-poly meshes with painted diffuse textures. Not photoreal, and not blocky Roblox parts. Rooms are modular and orthogonal: corridors, L-shapes, T-shapes, catwalks, circular greenhouse rooms. Props are recognisable industrial primitives: pipes, valves, fuse boxes, blast doors, lockers, server racks. Monsters are the opposite: smooth, deformed organic meshes. That contrast is the style.
 

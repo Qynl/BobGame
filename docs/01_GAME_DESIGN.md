@@ -151,15 +151,17 @@ Mobile Roblox gets on-screen buttons: lamp, red, breath, interact, flare, tether
 
 ### 7.1 Room count and shape
 
-- **10 rooms** per contract (9–11 by difficulty).
+- **10 main-path rooms** plus 2 branches. The Short Contract mutator uses 8 main-path rooms plus 2 branches.
 - **Three beats:** entry (1 room), objective body (5 rooms), exit (1 room plus final hold).
 - **Graph:** one main path with two side branches. One branch holds an optional loot room. One secret room per run, found by observation.
-- **Guaranteed:** at least 2 hiding spots per combat room, 1 oil can per 2 rooms, 1 flare per player, 2 tether recharge points.
+- **Guaranteed:** at least 2 hiding spots per combat room, 1 oil can per 2 rooms, 1 flare per player, 2 lamp recharge coils.
 - **No dead ends without a reward.** A dead end must give loot, lore, or a shortcut.
+
+The 14 room cards, their beats and variants are in `18_ROOM_BIBLE.md`. The seeded generator is `19_GENERATION_SYSTEM.md`. The 40 staged scares are in `20_SCARE_LEDGER.md`.
 
 ### 7.2 Contract objectives
 
-Each contract has a primary chain of 3–4 objectives and one optional objective.
+Each contract has a primary chain of 3 objectives (4 on Deep contracts) and one optional objective.
 
 | Objective | Interaction | Noise | Reward |
 |---|---|---|---|
@@ -409,6 +411,7 @@ Full layout and metrics are in `04_LEVEL_DESIGN.md`.
 - **Light:** 90% darkness, 10% warm pools. Practical lights. Volumetric fog. Wet specular.
 - **World:** real concrete bunker, steel pipes, puddles, practical lamps. No fantasy architecture, no steampunk.
 - **The Lank:** wet black filament, hollow sockets, needle mouth, too-long limbs. Studies from the owner's sketch, not a new design. No glowing eyes. No gore.
+- **Presence in frame:** every room frame stages one thing that should not be there: a hand, a turned back, a shadow, a black arm. Empty rooms are corridors.
 - **Sound:** water, pumps, cable hum, sub-bass, wet creaks. The Lank sounds like a rope under tension and a person breathing through a wall.
 - **Music:** sparse. Hub radio only. During hunts, no melody — just pulse and breath.
 

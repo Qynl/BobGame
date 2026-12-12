@@ -1,6 +1,6 @@
 # HOLLOWDEEP — Assets
 
-This folder holds the visual package: 34 concept images, 3 branding files, and the monster design control.
+This folder holds the visual package: 39 concept images, 3 branding files, and the monster design control.
 
 - **Gallery:** `GALLERY.md` — every image with a caption and use.
 - **Manifest:** `../docs/14_ASSET_MANIFEST.md` — size, status, production queue.
@@ -12,6 +12,7 @@ This folder holds the visual package: 34 concept images, 3 branding files, and t
 ## 1. What these images are
 
 - **Look target, not realism.** The set is stylised 3D horror in the spirit of Pressure: chunky mid-poly shapes, painted grunge textures, crisp bevels, thick fog, near-black frames. The palette is cold blue-black with one saturated accent per shot. They are not photographs and not film stills.
+- **Every room frame stages a presence.** A pale hand, a figure with its back turned, a black hand over a cabinet, or the Lank itself. An empty room is a corridor with better walls.
 - **Environment, room, entity and prop images:** AI-assisted look targets. They show shape language, material read and light direction. They are not screenshots from a finished build.
 - **The Lank:** stylised studies of the project owner's sketch. The lock files are the in-game silhouette, the socket and mouth macros, the design sheet and the scale sheet. They are not a new design. The written lock is `../docs/02_MONSTER_THE_LANK.md`.
 
@@ -76,7 +77,7 @@ assets/
 ├── entities/         Drowned, Bellkeeper, Choir, Silt Fry, Bloom (look targets)
 ├── keyart/           Cover, hero wide, Roblox thumbnail
 ├── lobby/            Concrete bunker hub, board, shop, lift, exterior
-├── rooms/            10 room look targets
+├── rooms/            15 room look targets
 ├── props/            Lamp, suit, breaker, resin, flare
 ├── lore/             Field Notes wall
 └── branding/         Logo, social preview, 512×512 Roblox icon

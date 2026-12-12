@@ -1,5 +1,17 @@
 # Changelog
 
+## v1.4 — 12 December 2026
+
+Scare-and-depth pass, by owner request. Current count: 39 concept images plus 3 branding files.
+
+- Rebuilt 8 room plates so something is in frame: the Lank at the end of the corridor and folded in the vent crawl, a black hand over the breaker cabinet, the Drum in the pump hall, the drowned figure in the bunks, the Bloom in the gallery, the arm in the choir shaft, and hands at the lake boat.
+- Added 5 room plates: the Pump Room, the Junction safe room, the Sump Crossing, the Bell Alcove and the Wick finale. The room set is now 14 cards, with 15 room plates.
+- Added `18_ROOM_BIBLE.md`: 14 room dossiers with entry read, timed beats, the presence in frame, rule, variants, failure and art.
+- Added `19_GENERATION_SYSTEM.md`: the seeded contract generator, slot grammar, graph algorithm, door kit, dressing, Director, flood model, three worked seeds and a 10,000-seed test plan.
+- Added `20_SCARE_LEDGER.md`: 40 staged scares, an escalation budget, 10 set pieces in detail and the anti-pattern list.
+- Rebuilt the hero wide around the Drum, and the cover around the corridor Lank. The old cover figure was smooth and off-lock; the new one has the funnel head, hollow sockets and needle slit.
+- Extended the room kit in `04_LEVEL_DESIGN.md`, and updated the README, docs index, gallery, asset manifest and asset notes to v1.4.
+
 ## v1.3 — 12 December 2026
 
 Pressure-look pass, by owner request. Current count: 34 concept images plus 3 branding files.

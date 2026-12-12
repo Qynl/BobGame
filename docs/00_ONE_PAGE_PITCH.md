@@ -116,7 +116,7 @@ Death is a tax, not a wipe. You lose carried loot, not your gear. Every death un
 
 ## The plan
 
-- **Now:** this pre-production package. Design, 34 concept images, research, roadmap, backlog.
+- **Now:** this pre-production package. Design, 39 concept images, 14 room cards, a generation system, 40 staged scares, research, roadmap, backlog.
 - **M1:** greybox prototype, 8 weeks.
 - **M2:** vertical slice, 8 weeks.
 - **M3–M4:** alpha and beta, 20 weeks.

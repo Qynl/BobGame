@@ -54,7 +54,7 @@
 | LVL-02 | Add doors, corridors, locked shortcuts | M | P0 | Main path and 2 branches work |
 | LVL-03 | Add water plane and depth zones | M | P0 | Ankle/waist states affect speed and noise |
 | LVL-04 | Add hiding spots | M | P0 | 2 per combat room |
-| LVL-05 | Add tether recharge points | S | P0 | 2 per run; visual is clear |
+| LVL-05 | Add lamp recharge coils | S | P0 | 2 per run; visual is clear |
 | LVL-06 | Add oil, flares, tags | S | P0 | All interactable; no duplicates |
 | LVL-07 | Build waypoint graph | M | P0 | Lank can reach every room |
 | LVL-08 | Add landmark (two dead pumps over a black well) | S | P1 | Visible from 2 rooms |

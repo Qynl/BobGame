@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.3 |
+| Version | 1.4 |
 | Style | Stylised 3D horror in the spirit of Pressure. Chunky mid-poly shapes, painted textures, blue-black base, one hard practical light, one saturated accent, thick fog. Scary, not photoreal. |
 | Engine constraints | Roblox mid-poly, Unity mid-poly |
 | Key emotion | Cold, quiet dread with warm pockets of safety |
@@ -172,10 +172,11 @@ HOLLOWDEEP keeps its own hook: white light attracts, red light hides, the tether
 - **Water:** ankle-deep in corridors, waist-deep in the hall. Black with amber reflections and fine fibre.
 - **Props:** pump housings, broken gauges, rope, oil drums, a dead diver's boot, a lunch box, a canary cage (empty).
 - **Signage:** stencilled numbers and arrows, hand-painted warnings, Meridian safety forms. No long readable text in art images.
-- **Landmark:** the two dead pumps over a black well. The water shivers when the pump starts.
+- **Landmark:** the two dead pumps over a black well. The water shivers when the pump starts. The Drum hangs from the crane hook above the sump.
 - **Colour script:** slate and rust, amber pools, one red lamp at the exit. The resin room adds gold.
+- **Presence:** every room frame stages one thing that should not be there. A handprint above a door. A black hand over a breaker cabinet. A pale arm out of a speaking tube. A pale arm over a bridge. The Lank is the strongest presence, so use it once or twice per run, not in every room.
 
-**Concept images:** `assets/rooms/entry-lock.jpg`, `pump-hall.jpg`, `breaker-room.jpg`, `drowned-bunks.jpg`, `lift-exit.jpg`, `vent-crawl.jpg`, `corridor-scare.jpg`.
+**Concept images:** `assets/rooms/entry-lock.jpg`, `pump-hall.jpg`, `pump-room.jpg`, `breaker-room.jpg`, `drowned-bunks.jpg`, `lift-exit.jpg`, `vent-crawl.jpg`, `corridor-scare.jpg`, `resin-gallery.jpg`, `choir-shaft.jpg`, `underlake.jpg`, `junction-safe.jpg`, `sump-crossing.jpg`, `bell-alcove.jpg`, `wick-shaft.jpg`.
 
 ---
 

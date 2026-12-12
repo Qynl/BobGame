@@ -4,7 +4,7 @@
 
 A co-op descent horror game set in a flooded mine. One blind thing follows the light home.
 
-`Pre-production package` · `Planning and visual assets only` · `34 concept images` · `18 numbered documents` · `No game build yet`
+`Pre-production package` · `Planning and visual assets only` · `39 concept images` · `21 numbered documents` · `No game build yet`
 
 ![HOLLOWDEEP key art](assets/keyart/hero-wide.jpg)
 
@@ -15,7 +15,7 @@ A co-op descent horror game set in a flooded mine. One blind thing follows the l
 This is the **complete pre-production package** for HOLLOWDEEP:
 
 - The finished game idea, design, lore and monster bible.
-- 34 concept images: in-game look targets for the Lank, five support entities, the bunker hub, ten rooms, props and key art.
+- 39 concept images: in-game look targets for the Lank, five support entities, the bunker hub, fourteen room cards, props and key art.
 - Stylised game art in the spirit of Pressure: chunky readable shapes, painted textures, thick fog, near-black frames and one saturated light per shot. Scary, not photoreal.
 - Research on Pressure and other co-op horror games.
 - Unity and Roblox technical plans.
@@ -155,6 +155,11 @@ Full roster: [`docs/17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) · Gallery: 
 | [`15_BACKLOG.md`](docs/15_BACKLOG.md) | M1–M2 tasks with acceptance criteria |
 | [`16_LAUNCH_CHECKLIST.md`](docs/16_LAUNCH_CHECKLIST.md) | 8-week launch runbook |
 | [`17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) | 6 entities, counters, combo rules |
+| [`18_ROOM_BIBLE.md`](docs/18_ROOM_BIBLE.md) | 14 room dossiers, variants, in-frame scares, validation |
+| [`19_GENERATION_SYSTEM.md`](docs/19_GENERATION_SYSTEM.md) | Seeded contracts, slots, graph, Director, flood, tests |
+| [`20_SCARE_LEDGER.md`](docs/20_SCARE_LEDGER.md) | 40 staged scares, escalation, staging rules |
+
+The room bible (`18`), the generation system (`19`) and the scare ledger (`20`) turn the room kit into 14 authored rooms, a seeded 10-room contract generator, and 40 staged scares. Each room has one thing in frame that should not be there.
 
 ### The visuals
 
@@ -163,12 +168,12 @@ Full roster: [`docs/17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) · Gallery: 
 | [`assets/monster/`](assets/monster/) | Lank silhouette, socket, mouth, design sheet and scale |
 | [`assets/entities/`](assets/entities/) | Drowned, Bellkeeper, Choir, Silt Fry, Bloom |
 | [`assets/lobby/`](assets/lobby/) | Sump House interior, dive board, shop, lift, exterior |
-| [`assets/rooms/`](assets/rooms/) | 10 room look targets |
+| [`assets/rooms/`](assets/rooms/) | 15 room look targets |
 | [`assets/props/`](assets/props/) | Lamp, suit, breaker, resin, flare |
 | [`assets/keyart/`](assets/keyart/) | Cover, hero wide, Roblox thumbnail |
 | [`assets/lore/`](assets/lore/) | Field Notes wall |
 | [`assets/branding/`](assets/branding/) | Logo, social preview, 512×512 Roblox icon |
-| [`assets/GALLERY.md`](assets/GALLERY.md) | All 34 concept images, plus 3 branding files |
+| [`assets/GALLERY.md`](assets/GALLERY.md) | All 39 concept images, plus 3 branding files |
 
 ---
 
