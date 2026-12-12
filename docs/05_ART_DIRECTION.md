@@ -2,32 +2,61 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.0 |
-| Style | Wet folk-industrial horror, grounded, low-saturation. Photoreal target on PC; PBR realistic on Roblox. |
-| Engine constraints | Roblox low-poly, Unity mid-poly |
+| Version | 1.3 |
+| Style | Stylised 3D horror in the spirit of Pressure. Chunky mid-poly shapes, painted textures, blue-black base, one hard practical light, one saturated accent, thick fog. Scary, not photoreal. |
+| Engine constraints | Roblox mid-poly, Unity mid-poly |
 | Key emotion | Cold, quiet dread with warm pockets of safety |
 
 ---
 
 ## 1. The look in one paragraph
 
-The world is wet, dark, and handmade. Everything looks like it was built by people who did not have enough money and then left in a hurry. Paint peels in long strips. Iron blooms orange. Water sits in every low place. Light comes from a few tired practical lamps: sodium amber, emergency green, cage red. The only beautiful thing is the resin, and it is wrong. The Lank is a hole in the world shaped like a person, made of wet black fibre. There are no glowing eyes, no gore, and no neon. The horror is in the silhouette and the sound.
+The world is wet, dark, and built by people who did not have enough money and then left in a hurry. The walls are poured concrete, not brick. Paint peels in long strips. Iron blooms orange. Water sits in every low place. Light comes from a few tired practical lamps: sodium amber, emergency green, cage red. The only beautiful thing is the resin, and it is wrong. The Lank is a hole in the world shaped like a person, made of wet black fibre. There are no glowing eyes, no gore, and no neon. The horror is in the silhouette and the sound.
 
-### 1.1 Photoreal target
+### 1.1 The look target
 
-The PC/Unity version targets photoreal PBR: wet skin, rough canvas, pitted iron, volumetric fog, practical lights, soft film grain, and real lens response. The Roblox version keeps the same design language with Future lighting, PBR materials, and meshes, at lower fidelity.
+The target is a **stylised 3D game**, not a photograph. Pressure is the closest reference. Rooms are built from simple, chunky, readable shapes with crisp bevels. Textures are painted, not scanned. Fog eats the far wall. Most of the frame is near black, and one practical light does all the work.
 
-The images in `assets/` are **look targets**, not in-game screenshots. They show material response, lighting and silhouette. They are not final textures and should not be shipped as flat decals.
+The same look runs on both engines. Roblox uses mid-poly meshes, Future lighting and a hard fog; Unity uses mid-poly meshes, baked and real-time lights, and the same grade. Neither version chases realism. A clean stylised shape reads better in a dark frame and ages better than a texture-heavy realistic one.
 
-**Photoreal rules:**
+The images in `assets/` are **AI-assisted look targets**, graded to one look with a shared colour, bloom and vignette pass. They are not screenshots from a finished build. The Lank panels are stylised studies of the owner's sketch: a silhouette, a socket macro, a mouth macro, a design sheet and a scale sheet.
 
-- Wet surfaces are the default. Dry surfaces look wrong.
-- Light comes from practical sources. No invisible fill.
-- Shadows are soft and deep, but edges stay readable.
-- Skin and cloth show subsurface warmth only when backlit.
-- Water reflects the room, not the sky.
-- Grain, bloom and chromatic aberration stay subtle. No Instagram filters.
-- The Lank is matte black with wet highlights. It is never glossy rubber.
+**Look rules:**
+
+- Shape first. Every prop, room and creature must read as one silhouette at 10 m.
+- Build from boxes and cylinders with visible thickness. Bevel the edges. Do not chase micro-detail on walls.
+- Textures are painted: broad grunge, rust at fixings, water staining rising from the floor. No photo scans.
+- 80 percent of the frame is blue-black. The light is a small, hard pool with a fast falloff.
+- One saturated accent per shot. Amber for work lamps, red for danger, green for power, resin gold for loot.
+- Bloom only on emitters: lamps, eyes, screens, resin. Never a global glow.
+- Fog is thick and blue. The far wall should be half gone.
+- No fantasy architecture, no steampunk, no giant brass bells, no glowing runes.
+- No organic wall mouths. The Choir lives in old speaking tubes and intercom grilles.
+- No gore. Wet black fibre, water, resin and rust do the work.
+- No new creature design. The Lank comes from the owner's sketch only.
+
+**Light rules:**
+
+- Every light comes from a visible fixture: a cage lamp, a fluorescent tube, a flare, resin.
+- One key light per frame, plus one accent. No invisible fill. Darkness is allowed to be dark.
+- Put the key above and behind the subject so the silhouette is rimmed, not flat lit.
+- Wet floor, wet pipe, wet helmet: specular streaks carry the material read.
+- Emissive colour is the threat language. Green means power or eyes. Red means emergency or danger. Amber means safety and work. Players learn to flinch at a hue.
+- Flicker is a tell. A light that stutters means something is close.
+- Keep the far exit readable as a black rectangle or a lit door. The player needs one route to read.
+
+### 1.2 Pressure: what we take, what we leave
+
+| We take | We leave |
+|---|---|
+| Dark, foggy, blue-black industrial rooms with one hard light | The deep-sea blacksite, its rooms and its logo |
+| Silhouette-first monsters with one uncanny feature | Its monsters, names and designs |
+| Colour as a threat language: green, orange, red, purple | Its exact colour code and keycard scheme |
+| A wide geometric UI type with mono document text | Its fonts as final brand assets, unless licensed |
+| First-person, low camera, about 70 degrees in the reference frames, monsters that feel oversized | Its room-crawl structure and hiding loop |
+| Death that teaches a rule | Paid revives and pay-to-win |
+
+HOLLOWDEEP keeps its own hook: white light attracts, red light hides, the tether hums, and one blind thing follows you between rooms.
 
 ---
 
@@ -46,8 +75,8 @@ The images in `assets/` are **look targets**, not in-game screenshots. They show
 | **Cold sky** | `#6C7F86` | Shaft light, storm, outside |
 
 **Rules:**
-- 80% of the frame is in the black-to-slate range.
-- One warm amber light per room. It is the eye's anchor.
+- 80% of the frame is in the black-to-slate range. This is the base rule from section 1.1.
+- One saturated accent per shot. In a room, that accent is usually one warm amber light. It is the eye's anchor.
 - Red is reserved for the lift, danger, and the red lamp. It is never decorative.
 - Resin gold is the only saturated colour that is not a light source. Use it sparingly.
 - No pure white lights except the player's white lamp and the camera flash.
@@ -72,7 +101,7 @@ The images in `assets/` are **look targets**, not in-game screenshots. They show
 | Floodworks | Sodium amber | Medium | High | Industrial, readable |
 | Bunkline | Bare bulb warm | Medium | High | Personal, tight |
 | Resin Gallery | Resin gold | Thick | Low | Beautiful, dreamlike |
-| Choirworks | Bioluminescent green | Thick | Low | Wrong, organic |
+| Choirworks | Amber tube glow | Thick | Low | Voices in the pipes |
 | Underlake | No key, rope lights | Very thick | Very high | Void, warm water |
 | The Wick | One lamp far below | Low | Extreme | Final, vertical |
 
@@ -123,13 +152,13 @@ The images in `assets/` are **look targets**, not in-game screenshots. They show
 
 **Feeling:** a warm lifeboat in a storm. The player should want to stay.
 
-- **Architecture:** 1920s brick and iron pump station. High windows with storm outside. A mezzanine with lockers. A flooded lower floor with a walkway.
-- **Light:** amber cage lamps, a green desk lamp at Marn's cage, a cold blue shaft from the high window. The lift has a red lamp.
+- **Architecture:** 1943 concrete bunker and pump station. Board-formed concrete walls, low vaulted ceiling, steel blast door, narrow armoured windows with storm outside. A mezzanine with lockers. A flooded lower floor with a walkway.
+- **Light:** amber cage lamps, a green desk lamp at Marn's cage, a cold blue shaft from a narrow window. The lift has a red lamp.
 - **Props:** mugs, oil cans, rope coils, diving helmets, a kettle, a radio, a wall of names, a map with pins, a chalk tally, a mop, boots.
-- **Marn's cage:** an old diving bell with a cut door. Shelves of flares, lamps, charms, and a shotgun she never uses.
-- **Dive board:** corkboard, paper contracts, red string, a tide chart, a photo of the 1974 crew with one face scratched out.
+- **Marn's cage:** an old steel decompression chamber with a cut door. Shelves of extinguishers, lamps, oil cans, rope, and a shotgun she never uses.
+- **Dive board:** corkboard, paper contracts, red string, a tide chart, a photo of the 1974 crew with one face blacked out.
 - **Codex wall:** pinned notes, photos, a child's drawing of the lift, a map with a black hole in it.
-- **The lift:** a steel cage with a red lamp, a brass lever, and a warning sign. It should look like it has gone down too many times.
+- **The lift:** a real industrial goods lift in a wet concrete shaft. Steel mesh gate, red lamp, brass lever, warning sign. It should look like it has gone down too many times.
 
 **Concept images:** `assets/lobby/sump-house-wide.jpg`, `dive-board.jpg`, `quartermaster-cage.jpg`, `cage-lift.jpg`.
 
@@ -139,11 +168,11 @@ The images in `assets/` are **look targets**, not in-game screenshots. They show
 
 **Feeling:** a machine that died and was left running.
 
-- **Architecture:** brick arches, iron pipes, riveted tanks, catwalks, valves, gauges, a flooded lower level.
+- **Architecture:** concrete vaults, steel pipes, riveted tanks, catwalks, valves, gauges, a flooded lower level.
 - **Water:** ankle-deep in corridors, waist-deep in the hall. Black with amber reflections and fine fibre.
-- **Props:** pump housings, broken gauges, a bell, rope, oil drums, a dead diver's boot, a lunch box, a canary cage (empty).
+- **Props:** pump housings, broken gauges, rope, oil drums, a dead diver's boot, a lunch box, a canary cage (empty).
 - **Signage:** stencilled numbers and arrows, hand-painted warnings, Meridian safety forms. No long readable text in art images.
-- **Landmark:** the flooded bell in the hall. It hangs just above the water and rings when the pump starts.
+- **Landmark:** the two dead pumps over a black well. The water shivers when the pump starts.
 - **Colour script:** slate and rust, amber pools, one red lamp at the exit. The resin room adds gold.
 
 **Concept images:** `assets/rooms/entry-lock.jpg`, `pump-hall.jpg`, `breaker-room.jpg`, `drowned-bunks.jpg`, `lift-exit.jpg`, `vent-crawl.jpg`, `corridor-scare.jpg`.
@@ -161,9 +190,9 @@ See `02_MONSTER_THE_LANK.md` for the full bible.
 - The head is the acting centre. It leads every movement.
 - The creature should look sad for one frame after a kill. Not evil. Lost.
 - Filaments must move in still air.
-- Scale: 5.2m. A 1.8m human reaches its waist.
+- Scale: 5.2m. A 1.8m human reaches the thigh.
 
-**Concept images:** `assets/monster/lank-fullbody.jpg`, `lank-face.jpg`, `lank-listen.jpg`, `lank-ceiling.jpg`, `lank-design-board.jpg`, `lank-proportion-guide.png`. The fullbody and face are the model lock; `lank-listen` and `lank-ceiling` are earlier head passes.
+**Lock images:** `lank-silhouette.jpg`, `lank-eye.jpg`, `lank-mouth.jpg`, `lank-design-board.jpg`, `lank-scale.jpg`. The silhouette and the written lock win. The studies are built from the owner's sketch, not a new design.
 
 **Other entities:** `assets/entities/drowned.jpg`, `bellkeeper.jpg`, `choir-wall.jpg`, `silt-fry.jpg`, `bloom.jpg`.
 
@@ -180,11 +209,12 @@ See `02_MONSTER_THE_LANK.md` for the full bible.
 - The tether indicator is a small amber bead on a wire at the edge of the screen.
 - Menus (pause/settings) use a dark paper texture and simple type.
 
-**Fonts:** use open-licence fonts only. Suggestions:
-- Headings: **Oswald** (SIL OFL) or **Barlow Condensed** (SIL OFL).
-- Body: **IBM Plex Sans** (SIL OFL) or **Inter** (SIL OFL).
+**Fonts:** use open-licence fonts only.
+- In-game headings: **Michroma** (SIL OFL), wide and cold, close to the Pressure register. Track it wide in caps.
+- In-game body and documents: **IBM Plex Mono** (SIL OFL) or Roboto Mono (Apache 2.0).
 - Handwriting: **Caveat** (SIL OFL).
-Include licence files if fonts are added. The planned build uses engine default fonts to avoid licence risk.
+
+The key art and the two art boards in `assets/monster/` already use Michroma and IBM Plex Mono. Include licence files if the fonts ship in the build. The planned build uses engine default fonts until then.
 
 **HUD inventory:**
 - Oil gauge (bottom right)
@@ -239,7 +269,7 @@ Include licence files if fonts are added. The planned build uses engine default 
 | `assets/branding/*` | Icon, social preview, wordmark |
 | `assets/lobby/*.jpg` | Hub modeling and lighting reference |
 | `assets/rooms/*.jpg` | Level blockout and lighting reference |
-| `assets/monster/*.jpg` | Creature modeling and animation reference |
+| `assets/monster/*.jpg` | In-game silhouette, socket and mouth studies from the owner's sketch; model and animation reference |
 | `assets/props/*.jpg` | Hero prop modeling reference |
 | `assets/lore/field-notes.jpg` | Codex and paper UI reference |
 
@@ -274,7 +304,7 @@ All images are **concept art**, not final in-game assets. They are generated for
 
 Before the art pass is approved, these five screenshots must work:
 
-1. **The first lift view:** player sees the Flooded Hall, the bell, and one amber lamp. It should look like a place, not a level.
+1. **The first lift view:** player sees the Flooded Hall, the two dead pumps, and one amber lamp. It should look like a place, not a level.
 2. **The locker view:** player inside a locker, looking through slats at the Lank passing. The silhouette must read.
 3. **The pump room:** two levels, one warm valve light, water reflections.
 4. **The resin gallery:** beautiful amber, wrong organic shapes, one dark exit.

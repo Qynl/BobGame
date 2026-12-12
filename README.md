@@ -4,7 +4,7 @@
 
 A co-op descent horror game set in a flooded mine. One blind thing follows the light home.
 
-`Pre-production package` · `Planning and visual assets only` · `36 concept images` · `18 numbered documents` · `No game build yet`
+`Pre-production package` · `Planning and visual assets only` · `34 concept images` · `18 numbered documents` · `No game build yet`
 
 ![HOLLOWDEEP key art](assets/keyart/hero-wide.jpg)
 
@@ -15,7 +15,8 @@ A co-op descent horror game set in a flooded mine. One blind thing follows the l
 This is the **complete pre-production package** for HOLLOWDEEP:
 
 - The finished game idea, design, lore and monster bible.
-- 36 concept images: the Lank, five other entities, the 3D hub, ten rooms, props and key art. Photoreal look targets for the creature, rooms and props.
+- 34 concept images: in-game look targets for the Lank, five support entities, the bunker hub, ten rooms, props and key art.
+- Stylised game art in the spirit of Pressure: chunky readable shapes, painted textures, thick fog, near-black frames and one saturated light per shot. Scary, not photoreal.
 - Research on Pressure and other co-op horror games.
 - Unity and Roblox technical plans.
 - A 12–18 month roadmap with milestones, budget and exit tests.
@@ -37,7 +38,7 @@ The GitHub repository is named `BobGame`. The game is HOLLOWDEEP.
 
 ## The hook
 
-You are a **Sump Diver** for Meridian Survey. You enter the **Sump House**, a physical 3D hub built into an old pump station. You take a contract, choose a lamp and two tools, and ride the cage lift into the flooded mine.
+You are a **Sump Diver** for Meridian Survey. You enter the **Sump House**, a physical 3D hub built into a sealed concrete bunker and pump station. You take a contract, choose a lamp and two tools, and ride the cage lift into the flooded mine.
 
 Your job: restore pumps, flip breakers, recover resin, and come back up. The water is rising. The Lank is listening.
 
@@ -47,9 +48,9 @@ It is five metres tall. It is made of wet black thread. It has no eyes. It hears
 
 ## The Lank
 
-![The Lank full body](assets/monster/lank-fullbody.jpg)
+![The Lank — silhouette study](assets/monster/lank-silhouette.jpg)
 
-**Locked design.** Tall funnel head, wide at the top and narrow at the chin. Two huge hollow sockets. No eyes, no glow, no nose. A long vertical mouth of thin needle teeth. Body of wet black filament, not muscle. Arms too long, hands with five claws. Legs too long, feet that splay into roots. **5.2 m tall.** A 1.8 m human reaches its waist.
+**Locked design.** Tall funnel head, wide at the top and narrow at the chin. Two huge hollow sockets. No eyes, no glow, no nose. A long vertical mouth of thin needle teeth. Body of wet black filament, not muscle. Arms too long, hands with five claws. Legs too long, feet that splay into roots. **5.2 m tall.** A 1.8 m human reaches the thigh.
 
 - **Blind.** It cannot see you.
 - **Hears** footsteps, splashes, doors, tools, breathing.
@@ -59,9 +60,9 @@ It is five metres tall. It is made of wet black thread. It has no eyes. It hears
 - **Grabs** for six seconds. Use a flare or be pulled into the dark.
 - **Never** enters the lift or the hub. **Never** spawns in your view. **Never** kills without a tell.
 
-![The Lank face](assets/monster/lank-face.jpg)
+![The Lank — needle mouth detail](assets/monster/lank-mouth.jpg)
 
-Full bible: [`docs/02_MONSTER_THE_LANK.md`](docs/02_MONSTER_THE_LANK.md) · Design board: [`assets/monster/lank-design-board.jpg`](assets/monster/lank-design-board.jpg) · Proportion guide: [`assets/monster/lank-proportion-guide.png`](assets/monster/lank-proportion-guide.png)
+Full bible: [`docs/02_MONSTER_THE_LANK.md`](docs/02_MONSTER_THE_LANK.md) · Design sheet: [`assets/monster/lank-design-board.jpg`](assets/monster/lank-design-board.jpg) · Scale sheet: [`assets/monster/lank-scale.jpg`](assets/monster/lank-scale.jpg)
 
 ---
 
@@ -101,7 +102,7 @@ The hub is a **physical place**, not a menu. You walk to the dive board, talk to
 ![The Sump House](assets/lobby/sump-house-wide.jpg)
 
 - **Dive board:** three contract cards with red string.
-- **Marn's cage:** a diving bell turned into a shop. Flares, oil, charms.
+- **Marn's cage:** a steel decompression chamber turned into a shop. Extinguishers, oil, lamps, charms.
 - **Lockers:** suit, lamp skin, loadout.
 - **Codex wall:** Field Notes from dead divers.
 - **Map table:** discovered rooms and the flood forecast.
@@ -141,7 +142,7 @@ Full roster: [`docs/17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) · Gallery: 
 | [`02_MONSTER_THE_LANK.md`](docs/02_MONSTER_THE_LANK.md) | Art lock, anatomy, AI, audio, lore |
 | [`03_WORLD_AND_LORE.md`](docs/03_WORLD_AND_LORE.md) | Carrow, Meridian, timeline, strata, endings |
 | [`04_LEVEL_DESIGN.md`](docs/04_LEVEL_DESIGN.md) | Hub layout, room kit, metrics, pacing |
-| [`05_ART_DIRECTION.md`](docs/05_ART_DIRECTION.md) | Palette, lighting, materials, photoreal target |
+| [`05_ART_DIRECTION.md`](docs/05_ART_DIRECTION.md) | Palette, lighting, materials, stylised game look |
 | [`06_AUDIO_DIRECTION.md`](docs/06_AUDIO_DIRECTION.md) | Sound layers, monster recipe, mix, licensing |
 | [`07_UNITY_TECH_PLAN.md`](docs/07_UNITY_TECH_PLAN.md) | Unity 6.3 build brief |
 | [`08_ROBLOX_TECH_PLAN.md`](docs/08_ROBLOX_TECH_PLAN.md) | Roblox/Rojo build brief |
@@ -159,7 +160,7 @@ Full roster: [`docs/17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) · Gallery: 
 
 | Folder | Contents |
 |---|---|
-| [`assets/monster/`](assets/monster/) | Lank full body, face, listen, ceiling, design board, scale, proportion guide |
+| [`assets/monster/`](assets/monster/) | Lank silhouette, socket, mouth, design sheet and scale |
 | [`assets/entities/`](assets/entities/) | Drowned, Bellkeeper, Choir, Silt Fry, Bloom |
 | [`assets/lobby/`](assets/lobby/) | Sump House interior, dive board, shop, lift, exterior |
 | [`assets/rooms/`](assets/rooms/) | 10 room look targets |
@@ -167,7 +168,7 @@ Full roster: [`docs/17_ENTITY_ROSTER.md`](docs/17_ENTITY_ROSTER.md) · Gallery: 
 | [`assets/keyart/`](assets/keyart/) | Cover, hero wide, Roblox thumbnail |
 | [`assets/lore/`](assets/lore/) | Field Notes wall |
 | [`assets/branding/`](assets/branding/) | Logo, social preview, 512×512 Roblox icon |
-| [`assets/GALLERY.md`](assets/GALLERY.md) | All 36 concept images, plus 3 branding files |
+| [`assets/GALLERY.md`](assets/GALLERY.md) | All 34 concept images, plus 3 branding files |
 
 ---
 
@@ -223,13 +224,13 @@ Backlog: [`docs/15_BACKLOG.md`](docs/15_BACKLOG.md) · Risks: [`docs/13_RISK_REG
 
 ---
 
-## A note on the monster upload
+## A note on the monster art
 
-The original creature sketch was supplied in chat but was not available as a downloadable file in the workspace. The proportion guide and design board are reconstructions from the visible design. They follow the funnel head, hollow sockets, vertical mouth, thread body, long claws and root feet.
+The creature is locked to the project owner's sketch. The sketch supplied in chat still does not reach the workspace as a file, so the monster pages use stylised 3D game studies of it: a near-black silhouette, a socket macro and a mouth macro. The body is wet black fibre, the sockets are holes with no glow, and the teeth catch one glint. These are studies, not a new design and not a final 3D model.
 
-Put the original scan in [`assets/monster/original-upload/`](assets/monster/original-upload/) when you have it. The original is the highest authority. If a render disagrees with it, the original wins.
+Put the original scan in [`assets/monster/original-upload/`](assets/monster/original-upload/) when you have it. The original is the highest authority. When the file is added, it replaces the study panels one for one.
 
-![The Lank design board](assets/monster/lank-design-board.jpg)
+![The Lank design sheet](assets/monster/lank-design-board.jpg)
 
 ---
 

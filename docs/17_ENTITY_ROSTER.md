@@ -6,7 +6,7 @@
 | Purpose | Pressure-like variety without losing the Lank as the main threat |
 | Rule | Every entity asks a different question. Every entity has a clear counter. |
 | Art | `assets/entities/` and `assets/monster/` |
-| Art status | The Lank pair is locked. The five support images are an early concept pass; the rules in this document win over the images. |
+| Art status | The Lank is locked to the owner's sketch; its lock art is the silhouette, socket and mouth. The five support images are stylised look targets, not model sheets. Full-body model sheets are P1/P2 in `15_BACKLOG.md`. The rules in this document win over the images. |
 
 ---
 
@@ -46,9 +46,9 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 
 **Rules:** blind, hears movement, follows white light, follows the tether hum, grabs for six seconds, retreats from flares. Cannot enter the lift or hub. See `02_MONSTER_THE_LANK.md`.
 
-**Art:** `assets/monster/lank-fullbody.jpg`, `lank-face.jpg`, `lank-listen.jpg`, `lank-ceiling.jpg`, `lank-design-board.jpg`.
+**Art:** lock files `lank-silhouette.jpg`, `lank-eye.jpg`, `lank-mouth.jpg`, `lank-design-board.jpg`, `lank-scale.jpg`.
 
-**Art status:** the fullbody and face are the model lock. Listen and ceiling are earlier head passes; use them for mood only.
+**Art status:** the silhouette, socket and mouth are the model lock. The studies are stylised 3D game art built from the owner's sketch, not a new design. The body is near-black with a thin rim light, the sockets are pure black holes, and the teeth catch one glint.
 
 **Why players talk about it:** it is quiet, it is tall, and it is sad. It does not roar. It listens.
 
@@ -69,7 +69,7 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 | Reward | Diver tag, oil can, lore |
 | Art | `assets/entities/drowned.jpg` |
 
-**Art note:** the concept image is a mood target. The final model is more bloated, with a pale eyeless face, no teeth, and water pouring from the mouth. No wounds.
+**Art note:** the image is a look target: a pale eyeless head above black water, water running from the open mouth. The final model adds the bloated body and one raised hand. No teeth, no wounds.
 
 **Behaviour:**
 
@@ -108,7 +108,7 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 | Reward | Bronze clapper, 40 Dross, lore |
 | Art | `assets/entities/bellkeeper.jpg` |
 
-**Art note:** the concept image reads as a diving helmet. The final model replaces the faceplate with a bronze ship's bell and adds a visible clapper. Keep the suit and the slow walk.
+**Art note:** the image is a look target of a vintage dive suit with a brass ship's bell on the collar, in a flooded room. The final model adds a visible clapper and a bronze rim. Keep the suit and the slow walk.
 
 **Behaviour:**
 
@@ -147,19 +147,19 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 
 **Behaviour:**
 
-1. A colony of mouths grows in a wall. It repeats fragments it has heard: radio lines, Marn's lines, player display names.
-2. If a player interacts with a mouth, or stands within 3m and talks in voice chat, it screams.
+1. A colony of voices grows inside the old speaking tubes and intercom grilles. It repeats fragments it has heard: radio lines, Marn's lines, player display names.
+2. If a player interacts with a tube, or stands within 3m and talks in voice chat, it screams.
 3. The scream is a 40m noise event and calls the Lank.
 4. Cutting the root silences the whole wall. The root is a thick amber vein at the base.
 5. A noise maker thrown at the wall feeds it a false voice and buys 20 seconds.
 
 **Safety and moderation:**
 
-- The mouths are **toothless and bloodless**. No gore.
+- The tubes are toothless and bloodless. No gore.
 - It never uses live voice recordings. It uses a fixed set of pre-recorded lines and insert names as text.
 - It does not repeat private information. Only display names and approved lines.
 
-**Art note:** the concept image shows some teeth for readability. The Roblox build uses a fully toothless, bloodless variant.
+**Art note:** the image is a in-game look target of old speaking tubes and intercom grilles in a damp wall. The Choir grows inside them. The build keeps them toothless and bloodless.
 
 **Audio:** layered whispers, a child's hum, a name. No scream until triggered.
 
@@ -179,6 +179,8 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 | Counter | Red light, stand still, flare, move to dry land |
 | Reward | None. It is a hazard, not a loot pinata. |
 | Art | `assets/entities/silt-fry.jpg` |
+
+**Art note:** the image is a macro in-game look target of the swarm in a lamp beam. The final model is a swarm of tiny pale shrimp-like creatures, each 2–4 cm.
 
 **Behaviour:**
 
@@ -204,6 +206,8 @@ HOLLOWDEEP has **one roaming killer**, the Lank, and **five supporting entities*
 ## 7. The Bloom
 
 **One line:** a person made of amber, waiting for a reason to open.
+
+**Art note:** the image is a in-game look target of amber resin sealing a dive boot and helmet. The Bloom is the growth, not the object.
 
 | Field | Value |
 |---|---|
@@ -257,7 +261,7 @@ The goal is pressure, not a pile-up.
 Roblox horror can be mature, but gore and realistic human suffering are risky. The roster uses:
 
 - Black ichor, water, resin, and fibre instead of blood.
-- Toothless mouths, no exposed organs, no dismemberment.
+- No teeth, no exposed organs, no dismemberment.
 - No child characters, no real-world violence, no self-harm.
 - No jumpscare face flashes.
 - A photosensitivity-safe flicker option.
@@ -283,7 +287,7 @@ Build P0 for the vertical slice. Add P1 for alpha. Add P2 for beta.
 
 ## 11. Art checklist per entity
 
-- [ ] Full-body concept, photoreal
+- [ ] Full-body model sheet: front, side, back and scale (P1/P2 in `15_BACKLOG.md`)
 - [ ] Front, side, back views
 - [ ] Height chart against a 1.8m human
 - [ ] Three behaviour poses

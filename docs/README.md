@@ -29,7 +29,7 @@ This is the planning and visual package for HOLLOWDEEP. It contains **no playabl
 | 02 | `02_MONSTER_THE_LANK.md` | The Lank: art lock, anatomy, AI, audio, lore | Done |
 | 03 | `03_WORLD_AND_LORE.md` | Carrow, Meridian, timeline, strata, endings | Done |
 | 04 | `04_LEVEL_DESIGN.md` | Hub layout, room kit, metrics, pacing | Done |
-| 05 | `05_ART_DIRECTION.md` | Palette, lighting, materials, photoreal target | Done |
+| 05 | `05_ART_DIRECTION.md` | Palette, lighting, materials, stylised game look | Done |
 | 06 | `06_AUDIO_DIRECTION.md` | Sound layers, monster recipe, mix, licensing | Done |
 | 07 | `07_UNITY_TECH_PLAN.md` | Unity 6.3 build brief (planning only) | Done |
 | 08 | `08_ROBLOX_TECH_PLAN.md` | Roblox/Rojo build brief (planning only) | Done |
@@ -49,9 +49,9 @@ This is the planning and visual package for HOLLOWDEEP. It contains **no playabl
 
 | File | What it is |
 |---|---|
-| `assets/GALLERY.md` | 36 concept images and 3 branding files, with captions |
+| `assets/GALLERY.md` | 34 concept images and 3 branding files, with captions |
 | `assets/README.md` | Provenance, licensing, how to add art |
-| `assets/monster/` | The Lank: full body, face, behaviour, scale, design guide |
+| `assets/monster/` | The Lank: silhouette, socket, mouth, scale, design guide |
 | `assets/entities/` | Drowned, Bellkeeper, Choir, Silt Fry, Bloom |
 | `assets/keyart/` | Cover, hero, Roblox thumbnail |
 | `assets/lobby/` | Sump House interior and exterior |
@@ -77,7 +77,7 @@ This is the planning and visual package for HOLLOWDEEP. It contains **no playabl
 
 | Field | Value |
 |---|---|
-| Package | v1.0 pre-production |
-| Date | 11 December 2026 |
-| Contains | 18 numbered documents plus this index, 36 concept images, 3 branding files, 0 lines of game code |
+| Package | v1.2 pre-production |
+| Date | 12 December 2026 |
+| Contains | 18 numbered documents plus this index, 34 concept images, 3 branding files, 0 lines of game code |
 | Next gate | Approve the Lank, hub, and 8-week greybox plan |

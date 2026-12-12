@@ -1,19 +1,25 @@
-# Original Monster Upload
+# Original monster upload
 
-This folder is reserved for the original creature sketch supplied by the project owner.
+Put the project owner's original sketch here.
 
-The chat upload did not reach the workspace as a file, so it is not included here. The current design files are reconstructions:
+**Filename:** `the-lank-original.png` or `the-lank-original.jpg`.
+**Do not overwrite it.** The original is the highest authority.
 
-- `../lank-proportion-guide.png` — shape and scale control drawing.
-- `../lank-design-board.jpg` — photoreal design board.
-- `../lank-fullbody.jpg`, `../lank-face.jpg`, etc. — look targets.
+The files in the parent folder are **stylised game studies of the visible sketch**:
 
-## How to add the original
+**Lock files:**
 
-1. Save the original image as `the-lank-original.jpg` or `.png`.
-2. Put it in this folder.
-3. Do not crop, resize, or overwrite it.
-4. Add a row to `../../../docs/14_ASSET_MANIFEST.md`.
-5. Add a note to `../README.md` if the design changes.
+- `../lank-silhouette.jpg` — in-game silhouette, 30 m read.
+- `../lank-eye.jpg` — socket macro. A hole, no eye, no glow.
+- `../lank-mouth.jpg` — vertical needle mouth macro.
+- `../lank-design-board.jpg` — dark one-page design sheet.
+- `../lank-scale.jpg` — 5.2 m against a 1.8 m diver, with a metre ruler.
 
-The original is the highest authority for the silhouette. If a render disagrees with it, the original wins.
+They are not copies of the original file. When the original is added:
+
+1. Update `../../docs/14_ASSET_MANIFEST.md` with the file name.
+2. Replace the study panels with the original panels, one for one.
+3. Keep the studies only if the owner wants a clean line version.
+4. Do not invent anatomy that is not in the original.
+
+If the study disagrees with the original, the original wins.

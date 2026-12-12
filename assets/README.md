@@ -1,6 +1,6 @@
 # HOLLOWDEEP — Assets
 
-This folder holds the visual package: 36 concept images, 3 branding files, and the monster design control.
+This folder holds the visual package: 34 concept images, 3 branding files, and the monster design control.
 
 - **Gallery:** `GALLERY.md` — every image with a caption and use.
 - **Manifest:** `../docs/14_ASSET_MANIFEST.md` — size, status, production queue.
@@ -11,7 +11,11 @@ This folder holds the visual package: 36 concept images, 3 branding files, and t
 
 ## 1. What these images are
 
-They are **look targets**. They show the intended silhouette, light, material and mood. They are not in-game screenshots, final textures, or shipping assets.
+- **Look target, not realism.** The set is stylised 3D horror in the spirit of Pressure: chunky mid-poly shapes, painted grunge textures, crisp bevels, thick fog, near-black frames. The palette is cold blue-black with one saturated accent per shot. They are not photographs and not film stills.
+- **Environment, room, entity and prop images:** AI-assisted look targets. They show shape language, material read and light direction. They are not screenshots from a finished build.
+- **The Lank:** stylised studies of the project owner's sketch. The lock files are the in-game silhouette, the socket and mouth macros, the design sheet and the scale sheet. They are not a new design. The written lock is `../docs/02_MONSTER_THE_LANK.md`.
+
+All of them are **look targets**. They are not in-game screenshots, final textures, or shipping assets.
 
 Use them to:
 
@@ -34,18 +38,20 @@ Do not:
 | Item | Detail |
 |---|---|
 | Project | HOLLOWDEEP (repository: BobGame) |
-| Date | 11 December 2026 |
-| Source | Generated for this project from original art direction |
+| Date | 12 December 2026 |
+| Look | Stylised 3D game art in the spirit of Pressure; blue-black base, one practical light, one saturated accent, thick fog |
+| Environment art | AI-assisted game concept art, graded to one look with a shared colour and bloom pass |
 | Monster source | A sketch supplied by the project owner in chat |
-| Original upload | Not available as a file in the workspace |
-| Reconstruction | `monster/lank-proportion-guide.png` and `monster/lank-design-board.jpg` |
+| Monster art | Stylised studies of that sketch: silhouette, socket and mouth macros, design sheet, scale sheet |
+| Board type | Michroma and IBM Plex Mono (SIL Open Font License) |
+| Original upload | Still not available as a file in the workspace |
 | Licence | All rights reserved (see `../LICENSE`) |
 
 ### The original sketch
 
-The owner supplied a black-and-white creature sheet in chat. It was not exposed as a downloadable file to the workspace. The proportion guide and design board are reconstructions from the visible design, not copies of the file.
+The owner supplied a black-and-white creature sheet in chat. It was not exposed as a downloadable file to the workspace. The five lock panels are studies of the visible design, not copies of the file.
 
-**Action:** put the original scan in `monster/original-upload/` when available. Keep the filename `the-lank-original.png` or `.jpg`. Do not overwrite it. Update the manifest.
+**Action:** put the original scan in `monster/original-upload/` when available. Keep the filename `the-lank-original.png` or `.jpg`. Do not overwrite it. Update the manifest. The original is the highest authority; when it is added, it replaces the study panels one for one.
 
 The locked design rules are in `../docs/02_MONSTER_THE_LANK.md`. If an image disagrees with the rules, the rules win.
 
@@ -54,6 +60,7 @@ The locked design rules are in `../docs/02_MONSTER_THE_LANK.md`. If an image dis
 ## 3. AI disclosure
 
 - These are AI-assisted concept images, directed and selected by the project team.
+- The Lank panels are studies of the owner's sketch, not a new creature.
 - They are labelled as concept art, not gameplay.
 - Final game assets should be modelled and textured by a human artist, using these images as reference.
 - Check the platform's AI content policy before uploading any image as a Roblox decal or store asset.
@@ -65,10 +72,10 @@ The locked design rules are in `../docs/02_MONSTER_THE_LANK.md`. If an image dis
 
 ```text
 assets/
-├── monster/          The Lank: full body, face, listen, ceiling, board, guide, scale
-├── entities/         Drowned, Bellkeeper, Choir, Silt Fry, Bloom
+├── monster/          The Lank: silhouette, socket, mouth, design sheet, scale; original-upload/
+├── entities/         Drowned, Bellkeeper, Choir, Silt Fry, Bloom (look targets)
 ├── keyart/           Cover, hero wide, Roblox thumbnail
-├── lobby/            Sump House interior, board, shop, lift, exterior
+├── lobby/            Concrete bunker hub, board, shop, lift, exterior
 ├── rooms/            10 room look targets
 ├── props/            Lamp, suit, breaker, resin, flare
 ├── lore/             Field Notes wall
@@ -79,14 +86,15 @@ assets/
 
 ## 5. Naming and sizes
 
-- Lowercase and hyphenated: `lank-fullbody.jpg`.
+- Lowercase and hyphenated: `lank-silhouette.jpg`.
 - Group by use, not engine.
 - No spaces, no dates, no "final-final".
-- New versions: `lank-fullbody-v2.jpg`; keep the approved file until the new one is signed off.
-- Concept art: 1024 px longest edge minimum.
-- Roblox icon: 512×512.
-- Roblox thumbnail: 1920×1080.
-- Steam capsule: 1920×620 plus the required variants.
+- New versions: `lank-silhouette-v2.jpg`; keep the approved file until the new one is signed off.
+- Concept art: 1392×752 landscape, or 832×1248 portrait for the Lank.
+- Detail panels: 600×750.
+- Design board: 1800×1200. Scale board: 1400×1150.
+- Key art: cover 832×1248, hero 1600×900, thumbnail 1392×752 (1920×1080 final is a production task).
+- Roblox icon: 512×512. Social preview: 1280×640.
 
 ---
 
@@ -104,7 +112,7 @@ assets/
 
 ## 7. Third-party assets
 
-No third-party images are included. If you add any:
+No third-party images are included. The board type uses Michroma and IBM Plex Mono, both under the SIL Open Font License. If you add more:
 
 - Create `third_party/LICENSES.md`.
 - Record the author, source URL, licence, and date.
@@ -118,16 +126,16 @@ No third-party images are included. If you add any:
 
 - `branding/social-preview.jpg` — 1280×640, GitHub and social share.
 - `branding/roblox-icon.jpg` — 512×512, Roblox icon.
-- `branding/logo.svg` — draft wordmark. Replace the system font before final use.
+- `branding/logo.svg` — vector funnel-head mark and wordmark, set in Michroma with a system fallback. Outline the type before final use.
 
 ---
 
 ## 9. Current gaps
 
 - Original monster sketch (owner upload).
-- Lank turnaround and detail macros.
+- Lank back view and three-quarter turnaround.
 - Final 3D models and textures.
-- Game logo lockup and 512×512 icon.
+- Game logo lockup.
 - 1920×1080 thumbnails and press shots.
 - UI icons and HUD mockup.
 - Marn character sheet.

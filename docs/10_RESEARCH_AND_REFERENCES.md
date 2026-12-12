@@ -79,6 +79,43 @@
 - Stats: https://romonitorstats.com/experience/12411473842
 - Review/analysis: https://endsights.com/pressure-roblox
 - Review: https://lva-accolades.net/4468/arts-and-entertainment/game-review-pressure
+
+### 2.4 Pressure visual language (art research, December 2026)
+
+This is the reference behind the v1.3 art pass. It is a reading of the game's look, not a copy of its assets.
+
+**Rendering.** Hand-authored mid-poly meshes with painted diffuse textures. Not photoreal, and not blocky Roblox parts. Rooms are modular and orthogonal: corridors, L-shapes, T-shapes, catwalks, circular greenhouse rooms. Props are recognisable industrial primitives: pipes, valves, fuse boxes, blast doors, lockers, server racks. Monsters are the opposite: smooth, deformed organic meshes. That contrast is the style.
+
+**Palette.** No published hex values exist. The read is a cool blue-grey base, near-black blue darkness, dim red emergency light, bright green eyes, orange searchlight beams, brown-pink flesh, and verdant green in the oxygen gardens. The environment stays at roughly 10–30 percent saturation. Saturation is reserved for light emitters and gameplay objects. A typical frame holds one cool key, one saturated accent, and near-black everywhere else.
+
+**Lighting.** Darkness is a mechanic, not a mood. A dark room starts a ~40 second timer before dim red emergency lights come on. A single flicker is the tell for the Angler. Bloom, blur and colour correction carry the image. Light sources are diegetic and sparse: ceiling fluorescents, emergency lamps, turret status lights, a green door light, green flares.
+
+**Materials.** Dark grey-green metal with orange-brown rust blooms at edges and fixings. Grey-blue concrete with dark water staining rising from the floor. Everything horizontal has a wet specular sheen. Hazard stripes, coloured floor paths, redaction bars on paper.
+
+**Monster rules.**
+
+1. Silhouette first. Most entities read as one shape at five metres: a mouth, a mass, a tentacle bundle, a light.
+2. Emissive eyes are the focal point and usually the brightest thing in frame.
+3. Gore is implied, not rendered. Flesh is described as brown, melting, disfigured; the render stays low-detail.
+4. One humanising detail on a monster: a cat pin, a wedding ring, a hand-drawn face.
+5. The Angler's body is hidden by thick dark blue smoke, so only the face reads. Community sources describe that face as a camera-facing billboard that always looks at you; the official wiki confirms the smoke, not the billboard. Either way, the trick only works because the art is stylised.
+
+**UI and type.** Five fonts, purpose-assigned: Michroma for the main interface, Zekton for tooltips, keycards and notices, Jura for document buttons, Roboto Mono for document body, Sarpanch for action hints. Health sits bottom-left and reddens toward a skull. The hotbar is bottom-centre with numbered slots. No minimap. Documents are monochrome with redaction bars.
+
+**Composition.** First person, roughly 70 degree field of view, camera at about 1.6 m, horizon slightly below centre. 70–85 percent of the frame in shadow. One warm ceiling fixture makes a hard pool at mid-frame. A wet floor gives a vertical specular smear. Something emissive sits at 40–60 percent frame height. The exit door is on the far wall.
+
+**Why it scares without realism.**
+
+1. It withholds the monster's body: a face in smoke, a black shape with a glowing face, a seam in the wall.
+2. Stylisation removes the uncanny-valley escape hatch. A semi-real model invites you to read it as a model; a stylised one reads as a thing.
+3. Darkness is systematic. Players learn to fear the light changing.
+4. Colour is a threat language. You flinch at a hue.
+5. The architecture is legible, so any anomaly is instantly visible.
+6. Sound does the rendering: muffled audio, footsteps out of sync, breathing in a locker.
+
+**What HOLLOWDEEP takes:** the blue-black base and one-accent rule, the silhouette-first monster, the diegetic light sources, the wide geometric type, the legible corridor with a black exit, and the idea that a stylised frame is scarier than a photoreal one. It does not take the facility, the monsters, the colour code, the keycards, or the fonts as brand assets.
+
+Sources: https://urbanshade.org/wiki/Settings · https://urbanshade.org/wiki/The_Angler · https://urbanshade.org/wiki/Squiddles · https://urbanshade.org/wiki/Wall_Dwellers · https://urbanshade.org/wiki/Eyefestation · https://urbanshade.org/wiki/Searchlights · https://urbanshade.org/wiki/Pandemonium · https://urbanshade.org/wiki/Sebastian_Solace · https://urbanshade.org/wiki/Health · https://urbanshade.org/wiki/Keycard · https://urbanshade.org/wiki/Documents · https://devforum.roblox.com/t/how-do-i-replicatebuild-those-types-of-rooms/3237896
 - Ranking: https://www.criticalhit.net/gaming/roblox-horror-games/
 
 ---

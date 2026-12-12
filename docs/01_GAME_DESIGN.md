@@ -18,7 +18,7 @@
 
 ## 1. One-page pitch
 
-**HOLLOWDEEP** is a short-run co-op horror game set in a flooded mine called the Sump. You are a contract diver for Meridian Survey. You enter through the Sump House, a physical hub built into an old pump station. You take a contract, choose gear, and ride the cage lift into the dark.
+**HOLLOWDEEP** is a short-run co-op horror game set in a flooded mine called the Sump. You are a contract diver for Meridian Survey. You enter through the Sump House, a physical hub built into a sealed concrete bunker and pump station. You take a contract, choose gear, and ride the cage lift into the dark.
 
 Your job is simple: restore pumps, flip breakers, recover resin, and come back up. The problem is **the Lank** — a five-metre figure made of wet black filament with two hollow eye sockets and a mouth full of needles. It cannot see. It hears every step, and it feels every lamp.
 
@@ -325,7 +325,7 @@ The full creature bible is in `02_MONSTER_THE_LANK.md`. The short version:
 |---|---|---|
 | **Fry** | Tiny silt shrimp. Swarm the white lamp; blind and slow. | Red light, move slowly, flare |
 | **Bloom** | Resin spores. Burst in white light and make a 20m noise. | Red light, crouch, shoot from distance |
-| **Choir** | Mouths in the wall mimic a teammate's voice. Answering (interacting) screams and calls the Lank. | Ignore, mark with chalk, cut the root |
+| **Choir** | Old speaking tubes mimic a teammate's voice. Answering (interacting) screams and calls the Lank. | Ignore, mark with chalk, cut the root |
 | **Bellkeeper** | A drowned miner with a bronze bell for a head. It rings, and the Lank comes. | Cut the clapper, avoid its route, use the ring as bait |
 | **Drowned** | Hands in deep water grab ankles. | Keep moving, use the catwalk, cut with wrench |
 | **Silt** | Deep soft patches. Sprinting makes a 35m noise and slows you. | Crouch, test with a thrown object |
@@ -362,7 +362,7 @@ The hub is a **physical 3D place**. There is no main menu. The only full-screen 
 
 - **Spawn deck:** players arrive from the stairs. A chalk wall records the last 10 runs.
 - **Dive board:** three contract cards, each with a physical pin and a small in-world panel. Walk up and interact.
-- **Marn's cage:** the quartermaster. An old diving bell converted into a shop cage. Items sit on shelves; you point at what you want. Marn comments on your deaths.
+- **Marn's cage:** the quartermaster. An old steel decompression chamber converted into a shop cage. Items sit on shelves; you point at what you want. Marn comments on your deaths.
 - **Locker room:** suit colour, charm, lamp skin, and loadout. A mirror shows your diver.
 - **Codex wall:** pinned Field Notes. Read them in-world. New pages glow faintly.
 - **Radio bar:** a social corner with a worn radio. Music is diegetic. Players can sit.
@@ -407,7 +407,8 @@ Full layout and metrics are in `04_LEVEL_DESIGN.md`.
 
 - **Palette:** sump black, wet slate, rust, sodium amber, emergency red, resin gold, bone.
 - **Light:** 90% darkness, 10% warm pools. Practical lights. Volumetric fog. Wet specular.
-- **The Lank:** wet black filament, hollow sockets, needle mouth, too-long limbs. No glowing eyes. No gore.
+- **World:** real concrete bunker, steel pipes, puddles, practical lamps. No fantasy architecture, no steampunk.
+- **The Lank:** wet black filament, hollow sockets, needle mouth, too-long limbs. Studies from the owner's sketch, not a new design. No glowing eyes. No gore.
 - **Sound:** water, pumps, cable hum, sub-bass, wet creaks. The Lank sounds like a rope under tension and a person breathing through a wall.
 - **Music:** sparse. Hub radio only. During hunts, no melody — just pulse and breath.
 

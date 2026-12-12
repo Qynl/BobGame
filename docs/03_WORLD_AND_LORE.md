@@ -11,7 +11,7 @@ The town of **Carrow** sits on a cold Atlantic coast. It was built around the **
 
 They lied. The water is not poisoned. It is **alive**.
 
-In the present day, Meridian runs a small "reclamation" program. Contract divers go down through the old pump station — the **Sump House** — to restart pumps, recover resin, and keep the water below the town. The pay is good because the work is illegal and the last crew did not come back.
+In the present day, Meridian runs a small "reclamation" program. Contract divers go down through the sealed concrete bunker and pump station — the **Sump House** — to restart pumps, recover resin, and keep the water below the town. The pay is good because the work is illegal and the last crew did not come back.
 
 You are a **Sump Diver**. You sign a contract. You go down. You come back up with something. Usually.
 
@@ -80,7 +80,7 @@ This is not explained in the first run. It is assembled from Field Notes, wall m
 - The player is the newest member. Marn gives you your first lamp.
 
 ### The Choir
-- Not an organization. A colony of mouths that grows in the flooded walls of the Choirworks.
+- Not an organization. A colony of voices that grows inside the old speaking tubes and intercom grilles of the Choirworks. It sounds like a crowd whispering behind the wall.
 - It mimics voices it has heard. It does not understand language. It wants to be answered.
 - It is the only thing the Lank avoids. They share the same water and do not speak.
 
@@ -94,17 +94,17 @@ This is not explained in the first run. It is assembled from Field Notes, wall m
 ## 6. Places
 
 ### The Sump House (hub)
-A 1920s pump station built over Shaft 2. The lower floor is flooded. Meridian converted it into a diver's station: lockers, a dive board, a cage shop, and a cage lift. It is warm, cramped, and smells of oil and wet wool. The storm outside is always audible.
+A 1943 concrete bunker built over Shaft 2 and the old pump house. The bunker was built to keep the pumps running through a war; Meridian later converted it into a diver's station. The lower floor is flooded. It has lockers, a dive board, a cage shop and a cage lift. It is warm, cramped, and smells of oil and wet wool. The storm outside is always audible.
 
 **Details:**
 - A chalk wall with the names of the last ten crews. Some names are crossed out.
 - A radio that plays a local station. The DJ reads the tide times and missing-person notices.
 - A map table with a hand-drawn tunnel network. New rooms appear as players explore.
-- A cage shop built from an old diving bell. Marn lives inside it. She has a kettle, a shotgun, and no patience.
+- A cage shop built into an old steel decompression chamber. Marn lives inside it. She has a kettle, a shotgun, and no patience.
 - A lift cage with a red lamp. It goes down 400 metres. The ride takes 20 seconds. It is the only safe place in the run.
 
 ### The Floodworks (Stratum 1)
-The upper pump level. Brick arches, iron pipes, ankle-deep water. The pumps are dead. The emergency lights still work in some rooms. This is where new divers learn the lamp, the tether, and the Lank.
+The upper pump level. Concrete vaults, steel pipes, ankle-deep water. The pumps are dead. The emergency lights still work in some rooms. This is where new divers learn the lamp, the tether, and the Lank.
 
 **Rooms:** Entry Lock, Service Corridor, Flooded Hall, Pump Room, Breaker Room, Drowned Bunks, Sump Crossing, Lift Exit.
 
@@ -112,13 +112,13 @@ The upper pump level. Brick arches, iron pipes, ankle-deep water. The pumps are 
 The old miners' dormitories. Tight rooms, bunk beds, lockers, and 60 years of belongings. The dead are still here, in the bunks and in the water. Diver tags are the main loot. The Lank is more active because the rooms are quiet and the doors are loud.
 
 ### The Resin Gallery (Stratum 3)
-A natural cavity filled with amber resin and warm water. The resin grows on bone. It glows faintly if you touch it, which is beautiful and dangerous. Spore blooms fill the air. The Lank does not like the resin light; it waits at the edges.
+A concrete gallery where amber resin seeps through the cracks and warm water sits in the low bays. The resin grows on bone. It glows faintly if you touch it, which is beautiful and dangerous. Spore blooms fill the air. The Lank does not like the resin light; it waits at the edges.
 
 ### The Choirworks (Stratum 4)
-A drowned church-shaped cavity. The walls are covered in mouths. They repeat the last voices they heard. The Lank avoids this place, which makes it the safest and most terrifying route. The Choir objective is to cut the root that feeds the mouths.
+A drowned chamber of old service tunnels. The walls are covered in speaking tubes and intercom grilles. Something grows inside them and repeats the last voices it heard. The Lank avoids this place, which makes it the safest and most terrifying route. The Choir objective is to cut the root that feeds the tubes.
 
 ### The Underlake (Stratum 5)
-A black underground lake. You cross by boat, with no lamp, following a rope. The water is deep and warm. Something moves under it. The Lank cannot follow into deep water, but the Drowned can.
+A flooded concrete reservoir. You cross by boat, with no lamp, following a rope. The water is deep and warm. Something moves under it. The Lank cannot follow into deep water, but the Drowned can.
 
 ### The Wick (Stratum 6, finale)
 The room behind the valve. A vertical shaft of black filament and warm water, lit by a single lamp far below. It is where Elias went. It is where the water comes from. The final choice: seal the shaft, burn the filament, or cut the tether and stay.

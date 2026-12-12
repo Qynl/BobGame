@@ -15,12 +15,12 @@
 |---|---|---|---|---|---|---|---|
 | R1 | Scope creep: 6 strata, 10 entities, multiplayer in two engines | 5 | 5 | 25 | 3 strata at launch, 4 entities, one engine at a time | New feature added without cutting one | Creative director |
 | R2 | "Pressure clone" perception | 4 | 4 | 16 | Tether, white/red lamp, flood, original world, public devlog | Comments call it a clone | Creative director |
-| R3 | Roblox moderation flags body horror or the Choir | 3 | 5 | 15 | No gore, toothless mouths, no child danger, pre-review | Asset warning or takedown | Community lead |
+| R3 | Roblox moderation flags body horror or the Choir | 3 | 5 | 15 | No gore, no teeth, no child danger, pre-review | Asset warning or takedown | Community lead |
 | R4 | Mobile performance below 60 fps | 4 | 4 | 16 | Part budget, 8 lights, streaming, low-end test device | FPS < 45 on baseline | Roblox engineer |
 | R5 | Data loss or duplication | 3 | 5 | 15 | UpdateAsync, retries, session lock, BindToClose, tests | Any lost Dross report | Roblox engineer |
 | R6 | Remote exploit: fake objectives, currency, kills | 3 | 5 | 15 | Server authority, validation, rate limits, audit | Exploit video or telemetry spike | Roblox engineer |
 | R7 | Unity Built-in pipeline deprecation | 4 | 3 | 12 | Unity 6.3 LTS, URP migration gate at M2 | Art pass needs URP | Unity engineer |
-| R8 | AI concept art inconsistency or licensing confusion | 4 | 3 | 12 | Art lock, proportion guide, human review, provenance file | Asset looks off-model | Art director |
+| R8 | AI concept art inconsistency or licensing confusion | 4 | 3 | 12 | Art lock, ink studies, human review, provenance file | Asset looks off-model | Art director |
 | R9 | Audio licensing or missing sound assets | 3 | 3 | 9 | CC0/original only, licence file per asset | No licence found | Audio lead |
 | R10 | Founder burnout | 4 | 4 | 16 | Scope cuts, weekly cadence, no crunch, contractor help | Two missed weeks | Producer |
 | R11 | Launch spike then drop (Pressure pattern) | 4 | 3 | 12 | Live ops, D7 focus, creator program, not just ads | CCU drops 50% in 2 weeks | Creative director |
@@ -64,7 +64,7 @@
 
 ### R3 — Roblox moderation
 
-**Why it happens:** horror with bodies, mouths, and water can cross the line.
+**Why it happens:** horror with bodies, voices, and water can cross the line.
 
 **Plan:**
 - No gore, blood, dismemberment, or exposed organs.
@@ -149,8 +149,8 @@
 - Hard visual lock in `02_MONSTER_THE_LANK.md`.
 - 30m silhouette test in fog.
 - No glowing eyes. No nose. No muscles. No hat brim.
-- The owner's original sketch is the source of truth. The proportion guide is the working reconstruction; compare every render to both.
-- Every new render is compared to the guide before use.
+- The owner's original sketch is the source of truth. The silhouette, socket and mouth files are the lock. If a study disagrees with the sketch, the sketch wins.
+- Every new model is compared to the sketch and the lock files before use. No new creature design is allowed.
 
 **Trigger:** a screenshot test fails or a team member says "it looks like Slender Man".
 

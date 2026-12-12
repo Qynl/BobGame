@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Version | 1.0 |
+| Version | 1.2 |
 | Classification | Meridian Survey: Entity C-07 "The Lank" |
 | Height | 5.2 m standing; 2.2 m folded |
 | Mass | 38 kg dry; 210 kg wet |
@@ -36,15 +36,17 @@ The creature is locked to the concept sheet supplied by the project owner:
 - Legs thin, splayed at the feet, like a burnt tree walking.
 - Human scale marker: 1.8 m. The creature is almost three times that.
 
-**Art files:**
+**Lock files:**
 
-- `assets/monster/lank-proportion-guide.png` — shape and scale control drawing.
-- `assets/monster/lank-design-board.jpg` — photoreal design board.
-- `assets/monster/lank-fullbody.jpg` — full-body look target.
-- `assets/monster/lank-face.jpg` — face close-up look target.
-- `assets/monster/lank-listen.jpg`, `lank-ceiling.jpg` — earlier head passes; mood targets only. The fullbody and face are the lock.
+- `assets/monster/lank-silhouette.jpg` — in-game silhouette for the 30 m read test.
+- `assets/monster/lank-eye.jpg` — socket macro. A hole in wet fibre. No eye, no glow.
+- `assets/monster/lank-mouth.jpg` — vertical needle mouth macro.
+- `assets/monster/lank-design-board.jpg` — dark one-page sheet built from the silhouette, socket and mouth.
+- `assets/monster/lank-scale.jpg` — 5.2 m against a 1.8 m diver, with a metre ruler.
 
-The uploaded sketch did not reach the workspace as a file. The proportion guide and design board are reconstructions from it. Put the original scan in `assets/monster/original-upload/` when you have it. Do not invent anatomy.
+The lock is the silhouette, the socket and mouth macros, and the written rules below. The uploaded sketch still does not reach the workspace as a file. Put the original scan in `assets/monster/original-upload/` when you have it. Do not invent anatomy.
+
+**Look:** the studies are stylised 3D game art, not photographs and not a final model. The body is near-black with a thin cold rim light. The sockets stay pure black holes. The teeth catch one glint. The creature is always the darkest thing in the frame.
 
 **Hard visual lock:**
 
@@ -55,6 +57,7 @@ The uploaded sketch did not reach the workspace as a file. The proportion guide 
 - Body is woven wet filament, not muscle. No ribcage, no abs, no pelvis.
 - Arms 2.4 m, hands with five long claws. Legs 3 m, root-like splayed ends. No shoes.
 - Matte black with wet specular highlights. Fine fibres drift in still air.
+- The studies are built from the owner's sketch, not a new design. The written rules below win over every image.
 
 ### 2.2 Shape language
 

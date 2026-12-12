@@ -122,7 +122,7 @@ Weeks are relative. Add 20% for illness, platform review, and scope creep.
 - First trailer shot list and 10 screenshots.
 
 **Exit criteria:**
-- 20 testers; 70% say the game looks "realistic" or "high quality" in a blind comparison.
+- 20 testers; 70% say the game looks like a real game, not a prototype, in a blind comparison.
 - 60 fps on mid-range PC and phone.
 - The Lank reads at 30m in a screenshot test.
 - The hub reads as a place, not a menu, in a 5-second test.

@@ -69,7 +69,7 @@ flowchart LR
 3. **Loop:** the secret branch may reconnect to the main path near the exit. This rewards exploration with time.
 4. **Objectives:** placed in the three objective rooms. Never two objectives in the same room.
 5. **Safe room:** one room has no monster spawn, a tether recharge, and an oil can. It is a breath, not a fortress.
-6. **Landmark:** one room has a unique feature visible from two rooms away: a flooded bell, a giant pump, a resin tree, a wall of mouths.
+6. **Landmark:** one room has a unique feature visible from two rooms away: the two dead pumps over a black well, a resin seep, a wall of speaking tubes.
 7. **Dead ends:** at most one, and it must contain loot or lore.
 8. **No room repeats in a run.** Each room type can appear once, except corridors.
 
@@ -104,7 +104,7 @@ flowchart LR
 | **Breaker Room** | 8×8 | Power objective | Breaker panel, sparks, cables | Electric arc, loud | 2 spots |
 | **Drowned Bunks** | 9×10 | Loot, lore | Bunk beds, lockers, mugs | Tight route, creaky floor | 4 lockers |
 | **Resin Gallery** | 10×14 | Survey, loot | Amber growths, vertical ledges | Spores, light burst | 2 spots |
-| **Choir Shaft** | 8×16 | Story, hazard | Vertical shaft, mouths, rope | Voice mimic, scream | 1 alcove |
+| **Choir Shaft** | 8×16 | Story, hazard | Vertical shaft, speaking tubes, rope | Voice mimic, scream | 1 alcove |
 | **Sump Crossing** | 12×8 | Set piece | Narrow bridge over black water | Fall, Drowned | None, keep short |
 | **Lift Exit** | 8×8 | Extraction | Cage, console, red lamp | Final hold | 1 locker |
 
@@ -127,7 +127,7 @@ flowchart LR
 - **Objectives:** Pump Room (valve), Breaker Room (2 breakers), Drowned Bunks (1 diver tag).
 - **Optional:** Resin Nook (survey anomaly) behind a loose panel in the Flooded Hall.
 - **Safe room:** Junction. Tether recharge and oil.
-- **Landmark:** the flooded bell in the Hall, visible from the corridor and the pump room.
+- **Landmark:** the two dead pumps over a black well in the Hall, visible from the corridor and the pump room.
 - **Tether anchor:** Entry Lock. 55m is enough to reach the Pump Room but not the secret.
 
 ### 4.3 Room dressing checklist
@@ -244,12 +244,12 @@ If the answer to all three is "nothing", the Director failed. Log it and fix the
 |---|---|---|---|
 | Entry Lock | Red cage lamp (steady) | Cold shaft from above | Safe, warm red |
 | Service Corridor | One flickering sodium tube | None | Long shadows |
-| Flooded Hall | Two hanging industrial lamps | Water bounce | Bell silhouette |
+| Flooded Hall | Two hanging industrial lamps | Water bounce | Pump silhouette |
 | Pump Room | Amber work lamp on the valve | Gauge glow | Sparks when valve turns |
 | Breaker Room | Emergency green | Arc flash | High contrast, loud |
 | Drowned Bunks | One bare bulb | Moonlight through a grate | Personal effects lit |
 | Resin Gallery | Resin amber (self-lit) | Warm water bounce | Beautiful, wrong |
-| Choir Shaft | No key light | Bioluminescent mouths | Vertical, disorienting |
+| Choir Shaft | No key light | Amber glow in the speaking tubes | Vertical, disorienting |
 | Sump Crossing | One red lamp at the far end | None | Pure black water |
 | Lift Exit | Red cage lamp | Console green | Final hold |
 

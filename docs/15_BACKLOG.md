@@ -57,7 +57,7 @@
 | LVL-05 | Add tether recharge points | S | P0 | 2 per run; visual is clear |
 | LVL-06 | Add oil, flares, tags | S | P0 | All interactable; no duplicates |
 | LVL-07 | Build waypoint graph | M | P0 | Lank can reach every room |
-| LVL-08 | Add landmark (flooded bell) | S | P1 | Visible from 2 rooms |
+| LVL-08 | Add landmark (two dead pumps over a black well) | S | P1 | Visible from 2 rooms |
 | LVL-09 | Run a pathfinding and fairness audit | S | P0 | No spawn within 25m; one escape per hunt |
 
 ### E3 — Player and lamp
@@ -89,6 +89,15 @@
 | LNK-08 | Grab and kill | M | P0 | 0.8s wind-up, 6s struggle |
 | LNK-09 | Signature audio | M | P0 | Blindfold test passes |
 | LNK-10 | 30m silhouette test | S | P0 | 8/10 testers read the shape |
+
+### E5 — Support entities
+
+| ID | Task | Size | Priority | Acceptance |
+|---|---|---|---|---|
+| ENT-01 | Drowned full-body model sheet | M | P1 | Front, side, back; 1.8m scale; water behaviour |
+| ENT-02 | Bellkeeper full-body model sheet | M | P1 | Front, side, back; 3m scale; visible clapper |
+| ENT-03 | Bloom full-body model sheet | M | P1 | Front, side, scale; spore pod; no gore |
+| ENT-04 | Choir and Silt Fry model sheets | M | P2 | For 1.0; tubes and swarm |
 
 ### E6 — Objectives and extraction
 

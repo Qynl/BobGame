@@ -24,7 +24,7 @@ A co-op descent horror game in a flooded mine. You and up to three divers go dow
 | Camera | First person |
 | Tone | Wet folk-industrial dread, not gore |
 
-You are a **Sump Diver** for Meridian Survey. You enter the **Sump House**, a physical 3D hub built into an old pump station. You take a contract, choose a lamp and two tools, and ride the cage lift into the flooded mine.
+You are a **Sump Diver** for Meridian Survey. You enter the **Sump House**, a physical 3D hub built into a sealed concrete bunker and pump station. You take a contract, choose a lamp and two tools, and ride the cage lift into the flooded mine.
 
 Your job: restore pumps, flip breakers, recover resin, and come back up. The water is rising. The Lank is listening.
 
@@ -116,7 +116,7 @@ Death is a tax, not a wipe. You lose carried loot, not your gear. Every death un
 
 ## The plan
 
-- **Now:** this pre-production package. Design, 36 concept images, research, roadmap, backlog.
+- **Now:** this pre-production package. Design, 34 concept images, research, roadmap, backlog.
 - **M1:** greybox prototype, 8 weeks.
 - **M2:** vertical slice, 8 weeks.
 - **M3–M4:** alpha and beta, 20 weeks.
